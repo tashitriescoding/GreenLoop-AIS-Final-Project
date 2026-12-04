@@ -1,0 +1,6 @@
+{
+  "name": "GreenLoop — Smart Waste Routing & Microgrid Planner",
+  "description": "Barangay electric waste-truck collection route optimizer and off-grid solar-battery-diesel microgrid dispatch planner aligned with UN SDG 11 and USC SDG 19.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
